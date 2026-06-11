@@ -1,0 +1,6 @@
+{
+  "name": "Areej Perfumes",
+  "description": "متجر أريج للعطور الفاخرة - تجربة تسوق راقية لعطور متميزة وفريدة بتصميم عصري وأنيق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
